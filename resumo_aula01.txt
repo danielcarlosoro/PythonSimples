@@ -45,3 +45,30 @@ A parte de documentação do git tem várias informações interessantes e impor
 para verificar se foi instalado, entrar no cmd e digitar git. Se aparecer algo, foi instalado][
 Outro lugar usado é o Github
 O github é um repositório remoto e público para armazenar os projetos criados no git
+priimeiro é necessário dizer que esse é um repositório git, pelo comando:
+    - git init
+    Depois é possível ver que fica em verde o que vai para o git
+para ver quais os arquivos foram enviados ao git, usar o comando
+    : git status
+    tudo que esta em vermelho pode ser adicionado e acionado com o git
+    procurar figura com o termo: git add commit
+Criar um arquivo com extensão .gitignore, e escrever nele quais aqruivos NÃO SERÃO ENVIADOS AO GIT
+    .ipynb_checkpoints/ - não enviado pois tem arquivos temporários
+    .venv/ - não enviado pois tem bibliotecas e é pesado
+    executar.bat - extensões .bat podem gerar problemas
+    para validar, reescreva o comando git status, que os arquivos ignorados não irão aparecer
+Próximo passo é enviar ao git
+Se digitar o comando: git add <nome do arquivo> : irá enviar apenas um arquivo. O comando para enviar vários arquivos
+    uma pasta é:
+    git add .
+    Digitando: git status : irá mostrar na cor verde os arquivos a serem enviados
+Enviando projeto
+    git commit -m "Texto" -
+        git commit -m - comando para enviar
+        "Texto" - comentário sobre versão
+        Na primeira vez digitado, o programa solicita as configurações do usuário e email. Depois funciona normal
+        git config --global user.email "danielcarlosoro@gmail.com"
+        git config --global user.name "Daniel Carlos Oro"
+Se houver alterações nos arquivos, E O ARQUIVO FOR SALVO, irá aparecer um "M" nos arquivos alterados.
+    Significa que o git identificou quais arquivos foram alterados se comparados com a ultima versão, e 
+    que devem ser enviados ao git com atualização
