@@ -72,3 +72,6 @@ Enviando projeto
 Se houver alterações nos arquivos, E O ARQUIVO FOR SALVO, irá aparecer um "M" nos arquivos alterados.
     Significa que o git identificou quais arquivos foram alterados se comparados com a ultima versão, e 
     que devem ser enviados ao git com atualização
+    Depois é necessário enviar novamente ao git, com os comandos git add . e git commit "texto"
+Para verificar como está o status do arquivo,
+    git log
