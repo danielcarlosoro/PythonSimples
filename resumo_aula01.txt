@@ -1,0 +1,47 @@
+
+------
+Aula 2/07
+Gerenciador de bibliotecas, pip
+Comando: pip - lista de comandos
+comando: pip list - lista todas as bibliotecas
+biblioteca dash - biblioteca para dashboard de análise de dados
+site https://pypi.org/ - site sobre as bibliotecas pythonn
+    Se digitar o nome da biblioteca, apresenta as informações
+    no exemplo, fala sobre a biblioteca dash
+    normalmente se mostra o comando para instalar a versão mais recente: pip install dash
+    na aba histórico de lançamentos, mostra quais as versões já lançadas. Se clicar em determinada versão,
+        mostra o comando para instalar uma versão específica: pip install dash==3.2.0
+    No vídeo, a versão  mais recente é de 4 de nov de 2024, 2.18.2, de 4 de novembro de 2024.
+É importaante saber quais as bibliotecas e quais as versões instaladas
+Comando para apresentar a biblioteca e a versão instalada: pip freeze
+pip show "nome da biblioteca" - apresenta informações sobre a biblioteca
+o ambiente virtual no python é utilizado para garantir e verificar quais as bibliotecas serão utilizadas, e te
+    ter o controle de versões
+o módulo para máquina virtual é o VM, que possibilita criar ambientes virtuais de desenvolvimento
+python -m venv .venv
+    python - acessa o python
+    -m - acesso aos módulos, nativos ou não
+    venv - biblioteca de máquina virtual
+    .venv - nome da máquina virtual criada
+para acessar a mv criada, utilizar o comando
+    .\.venv\Scripts\activate
+    Abrir o cmd administrador, e digitar Set-ExecutionPolicy -ExecutionPolicy unrestricted, para poder executar
+    A princípio, volta ao normal quando reinicia o pc
+Se executar o pip list agora, vai mostrar apenas as bibliotecas carregas especificamente nesse projeto
+No vídeo, foi instalado pip install pandas, e instalou o pandas. Depois apareceu as bibliotecas que vem com o pandas
+Essa é a forma de controlar as versões instaladas
+pip freeze > requirements.txt - verifica as versões criadas e grava no arquivo requirements.txt
+no video, foi escrito no arquivo requirements duas bibliotecas, e não foram colocados as versões. Mas é possível
+    pedir para instalar todas as versões de uma vez só, da o comando pip install -r .\requirements.txt
+    se já estiver instalado, não irá mudar nada. Se não tiver, será instalado. Vantagem para instalação em lote
+
+----------Fim AULA 2/07
+
+---- Início Aula 2/08
+Introdução ao Github - utilizado para sistema de controle de versão em projetos, normalmente usado para programação
+    É interessante e usado mais em programação
+Baixar o programa git - site: https://git-scm.com/ - foi desenvolvido pela galera do linux
+A parte de documentação do git tem várias informações interessantes e importantes
+para verificar se foi instalado, entrar no cmd e digitar git. Se aparecer algo, foi instalado][
+Outro lugar usado é o Github
+O github é um repositório remoto e público para armazenar os projetos criados no git
